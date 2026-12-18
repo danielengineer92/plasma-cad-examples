@@ -1,0 +1,6 @@
+87,770 triangles
+Housing   10 in tall, 6 in wide
+Corners   R56.2 mm
+36 grille slots   80 intake slots
+9 CAD features
+Wrote Purifier.plsmpart

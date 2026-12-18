@@ -1,0 +1,814 @@
+{
+  "format_version": 12,
+  "document": {
+    "meta": {
+      "name": "T-slot machine stand",
+      "description": "40 mm T-slot extrusion with a square-ended shelf frame"
+    },
+    "units": "Millimeters",
+    "custom_properties": {},
+    "revision_table": [],
+    "material": "Aluminum6061",
+    "custom_materials": [],
+    "assigned_custom_material": null,
+    "parameters": {},
+    "sketches": {
+      "d6d338c3-6d76-5886-bb1a-0da8c0c6e24f": {
+        "name": "Front rail path",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "ded9e913-b97c-521c-a8cb-9d14fca8ceb4": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "53ea94af-a486-5dcb-abab-1b4d3ca69c42": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -20.0,
+                    0.0
+                  ],
+                  "end": [
+                    1180.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "ded9e913-b97c-521c-a8cb-9d14fca8ceb4",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "a9907d30-c78e-54b3-9d48-a4684b184b14": {
+        "name": "Rear rail path",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "0bd756d6-8801-5d38-8f8c-91482d70dace": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "b9415b27-227f-598a-a077-f6e127012f9b": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -20.0,
+                    680.0
+                  ],
+                  "end": [
+                    1180.0,
+                    680.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "0bd756d6-8801-5d38-8f8c-91482d70dace",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "e0e24616-7ae0-5bdc-b861-38e2e5352bf6": {
+        "name": "Left cross path",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "1f29fc79-04a6-5adb-8b7f-c400de579508": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "995a047a-cfa1-5267-b9f9-74b9b8f89449": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    20.0
+                  ],
+                  "end": [
+                    0.0,
+                    660.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "1f29fc79-04a6-5adb-8b7f-c400de579508",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "1537ac69-447b-5383-9ba5-58a8764bb7c0": {
+        "name": "Left front leg path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "YZ"
+            },
+            "distance": 0.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "2f1b23b3-d300-500f-a32c-c36e0551e388": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "b390f432-9fa6-5b0a-abcf-4f73363b3f1b": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    -780.0
+                  ],
+                  "end": [
+                    0.0,
+                    -20.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "2f1b23b3-d300-500f-a32c-c36e0551e388",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "9c2710b2-12cf-51e2-b0bf-51075c2acae8": {
+        "name": "Left rear leg path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "YZ"
+            },
+            "distance": 0.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "edb50d00-e92c-5c1c-90a2-b102993a1090": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "57e80639-1d88-5171-b109-4a0fb9992cf8": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    680.0,
+                    -780.0
+                  ],
+                  "end": [
+                    680.0,
+                    -20.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "edb50d00-e92c-5c1c-90a2-b102993a1090",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "b3ad815e-1f2e-5711-9b7a-e82f9c93bdb8": {
+        "name": "Right cross path",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "6058aaac-9c02-5062-ae12-81a376050dda": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "0c350fcc-e986-5435-a63a-69d78187d48d": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    1160.0,
+                    20.0
+                  ],
+                  "end": [
+                    1160.0,
+                    660.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "6058aaac-9c02-5062-ae12-81a376050dda",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "eb6f7e25-7928-5c6f-85e1-2d7d6b45f9a2": {
+        "name": "Right front leg path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "YZ"
+            },
+            "distance": 1160.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "77ba783a-a511-567a-8060-fab3a6583add": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "c78d65ec-b42f-5e56-bb17-fa3b66ae7a56": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    -780.0
+                  ],
+                  "end": [
+                    0.0,
+                    -20.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "77ba783a-a511-567a-8060-fab3a6583add",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "4b82bbe0-a371-5550-be44-f4957cdbf5af": {
+        "name": "Right rear leg path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "YZ"
+            },
+            "distance": 1160.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "9d40e851-4cc4-52bd-801e-35044ba209bf": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "da47fd14-ca3f-5e46-8251-8cd626f8c377": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    680.0,
+                    -780.0
+                  ],
+                  "end": [
+                    680.0,
+                    -20.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "9d40e851-4cc4-52bd-801e-35044ba209bf",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "4f532888-b8c4-58fd-b00e-7ad7acf7bf36": {
+        "name": "Front tie path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": -560.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "05528b08-f2d0-56b8-9928-d52c7700eb9d": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "651c4a9b-8e86-57f9-ad5e-125fc71a079d": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    20.0,
+                    0.0
+                  ],
+                  "end": [
+                    1140.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "05528b08-f2d0-56b8-9928-d52c7700eb9d",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "ef8efcfb-05db-5b53-95cc-e287e321093d": {
+        "name": "Rear tie path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": -560.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "80fcbb5e-4285-5ddd-a88f-27007567d548": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "ec8185ab-6694-5291-b7a0-172bbdd98bca": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    20.0,
+                    680.0
+                  ],
+                  "end": [
+                    1140.0,
+                    680.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "80fcbb5e-4285-5ddd-a88f-27007567d548",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "0184e70d-7e05-5810-b9a9-4666a382765e": {
+        "name": "Left tie path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": -560.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "a0285f09-24db-5b91-9694-feb589d45542": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "a11ed2c1-f381-5f71-b4fd-2b84540ecd3e": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    20.0
+                  ],
+                  "end": [
+                    0.0,
+                    660.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "a0285f09-24db-5b91-9694-feb589d45542",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "2439a82f-299a-5384-aa60-5b0ee3c071ea": {
+        "name": "Right tie path",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": -560.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "044b9a01-54a3-5f48-a1e8-ca88fdd6494c": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "a573a828-326b-5696-9c66-245f1b41ccb7": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    1160.0,
+                    20.0
+                  ],
+                  "end": [
+                    1160.0,
+                    660.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "044b9a01-54a3-5f48-a1e8-ca88fdd6494c",
+          "revolve_axis": null,
+          "driven": []
+        }
+      }
+    },
+    "sketches_3d": {},
+    "reference_meshes": {},
+    "features": [
+      {
+        "id": "6b09dd85-6072-5d57-af61-28c6cda9d367",
+        "name": "Front rail",
+        "def": {
+          "Weldment": {
+            "path_sketch": "d6d338c3-6d76-5886-bb1a-0da8c0c6e24f",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "1048437f-5ded-5314-837e-cac977a12ba6",
+        "name": "Rear rail",
+        "def": {
+          "Weldment": {
+            "path_sketch": "a9907d30-c78e-54b3-9d48-a4684b184b14",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "51b5f8b0-307f-55b5-8920-63dfc6bfd75b",
+        "name": "Left cross",
+        "def": {
+          "Weldment": {
+            "path_sketch": "e0e24616-7ae0-5bdc-b861-38e2e5352bf6",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "d985d70f-1dc3-5390-8f2c-09db25e52628",
+        "name": "Left front leg",
+        "def": {
+          "Weldment": {
+            "path_sketch": "1537ac69-447b-5383-9ba5-58a8764bb7c0",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "1e4aadc4-081d-51df-a4d6-a6db301595f5",
+        "name": "Left rear leg",
+        "def": {
+          "Weldment": {
+            "path_sketch": "9c2710b2-12cf-51e2-b0bf-51075c2acae8",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "568303e8-a676-5ce1-892e-6d56a2ac8237",
+        "name": "Right cross",
+        "def": {
+          "Weldment": {
+            "path_sketch": "b3ad815e-1f2e-5711-9b7a-e82f9c93bdb8",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "4f3ffd60-3c4e-5661-be9b-937e7ff3b456",
+        "name": "Right front leg",
+        "def": {
+          "Weldment": {
+            "path_sketch": "eb6f7e25-7928-5c6f-85e1-2d7d6b45f9a2",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "392b6f46-392b-54c4-b857-dae7a06a45fe",
+        "name": "Right rear leg",
+        "def": {
+          "Weldment": {
+            "path_sketch": "4b82bbe0-a371-5550-be44-f4957cdbf5af",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "efb5c76d-adc5-54d4-8383-53e5c8d006a0",
+        "name": "Front tie",
+        "def": {
+          "Weldment": {
+            "path_sketch": "4f532888-b8c4-58fd-b00e-7ad7acf7bf36",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "8b9a2723-2ad8-5718-a508-e0675eff5b92",
+        "name": "Rear tie",
+        "def": {
+          "Weldment": {
+            "path_sketch": "ef8efcfb-05db-5b53-95cc-e287e321093d",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "02e6dc4e-29f2-57f7-9c28-a8ac19bfe881",
+        "name": "Left tie",
+        "def": {
+          "Weldment": {
+            "path_sketch": "0184e70d-7e05-5810-b9a9-4666a382765e",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "79b11dea-6043-5e3d-82e3-14c46d5191e8",
+        "name": "Right tie",
+        "def": {
+          "Weldment": {
+            "path_sketch": "2439a82f-299a-5384-aa60-5b0ee3c071ea",
+            "profile": {
+              "kind": "GenericTSlot40V1",
+              "width_mm": 40.0,
+              "height_mm": 40.0,
+              "thickness_mm": 3.0
+            },
+            "corners": "Butt"
+          }
+        },
+        "suppressed": false
+      }
+    ],
+    "body_names": {},
+    "body_visibility": {},
+    "datum_visibility": {},
+    "body_appearances": {},
+    "body_materials": {},
+    "body_appearance_overrides": [],
+    "sheet_bodies": [],
+    "surface_bodies": [],
+    "curve_bodies": [],
+    "sheet_params": null,
+    "gauge_table": [],
+    "bend_allowance_table": [],
+    "bend_deduction_table": [],
+    "bends": [],
+    "configurations": {},
+    "active_config": null,
+    "rollback_index": null,
+    "named_views": {},
+    "globals": {},
+    "dimension_equations": {}
+  }
+}

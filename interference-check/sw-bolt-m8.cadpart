@@ -1,0 +1,173 @@
+{
+  "format_version": 12,
+  "document": {
+    "meta": {
+      "name": "sw-bolt-m8",
+      "description": "M8 socket head bolt"
+    },
+    "units": "Millimeters",
+    "custom_properties": {},
+    "revision_table": [],
+    "material": "Steel",
+    "custom_materials": [],
+    "assigned_custom_material": null,
+    "parameters": {},
+    "sketches": {
+      "71916c37-8d80-58b7-a8c0-7559be39a3cc": {
+        "name": "Shank",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "48776013-44ea-5a0f-8a99-5dd92b7eef09": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "da21d311-5228-583f-b427-167cdabf5899": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    0.0,
+                    0.0
+                  ],
+                  "radius": 4.0
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "48776013-44ea-5a0f-8a99-5dd92b7eef09",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "7bc64596-3664-50af-a800-32fa01879681": {
+        "name": "Head",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "0fbb9d42-f23a-5881-93c3-4b11496741ad": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "ebfe3c72-8a52-5c20-9d36-0052de94cd88": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    0.0,
+                    0.0
+                  ],
+                  "radius": 6.5
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "0fbb9d42-f23a-5881-93c3-4b11496741ad",
+          "revolve_axis": null,
+          "driven": []
+        }
+      }
+    },
+    "sketches_3d": {},
+    "reference_meshes": {},
+    "features": [
+      {
+        "id": "55a0225e-8a33-5b67-94a9-e92edf050e43",
+        "name": "Boss-Shank",
+        "def": {
+          "ExtrudeBoss": {
+            "sketch": "71916c37-8d80-58b7-a8c0-7559be39a3cc",
+            "distance": 24.0,
+            "reverse": true,
+            "selected_contours": null,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind",
+            "symmetric": false,
+            "merge_result": true
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "fa9cd872-6c26-58d8-a250-35609997fc3f",
+        "name": "Boss-Head",
+        "def": {
+          "ExtrudeBoss": {
+            "sketch": "7bc64596-3664-50af-a800-32fa01879681",
+            "distance": 5.0,
+            "reverse": false,
+            "selected_contours": null,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind",
+            "symmetric": false,
+            "merge_result": true
+          }
+        },
+        "suppressed": false
+      }
+    ],
+    "body_names": {},
+    "body_visibility": {},
+    "datum_visibility": {},
+    "body_appearances": {
+      "55a0225e-8a33-5b67-94a9-e92edf050e43": {
+        "color": [
+          0.16,
+          0.17,
+          0.19
+        ],
+        "roughness": 0.35
+      }
+    },
+    "body_materials": {},
+    "body_appearance_overrides": [],
+    "sheet_bodies": [],
+    "surface_bodies": [],
+    "curve_bodies": [],
+    "sheet_params": null,
+    "gauge_table": [],
+    "bend_allowance_table": [],
+    "bend_deduction_table": [],
+    "bends": [],
+    "configurations": {},
+    "active_config": null,
+    "rollback_index": null,
+    "named_views": {},
+    "globals": {},
+    "dimension_equations": {}
+  }
+}

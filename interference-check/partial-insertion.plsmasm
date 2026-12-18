@@ -1,0 +1,173 @@
+{
+ "format_version": 2,
+ "assembly": {
+  "meta": {
+   "name": "Bolt interference",
+   "description": ""
+  },
+  "custom_properties": {},
+  "components": [
+   {
+    "id": "0bea2351-9192-5007-8373-d0338ac9c141",
+    "name": "base plate",
+    "part_path": "sw-base-plate.cadpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "fixed": true,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   },
+   {
+    "id": "db74ae56-c5f5-5fa6-9270-fe2a46cfbb16",
+    "name": "flange",
+    "part_path": "housing.plsmpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "fixed": false,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   },
+   {
+    "id": "1be4e0d0-cc63-50fc-9f11-0f08398cb2f8",
+    "name": "bolt 1",
+    "part_path": "sw-bolt-m8.cadpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      28.0,
+      28.0,
+      15.0
+     ]
+    },
+    "fixed": false,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   },
+   {
+    "id": "f7649ce7-05e7-5760-a7ca-867d877b6a7e",
+    "name": "bolt 2",
+    "part_path": "sw-bolt-m8.cadpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      -28.0,
+      28.0,
+      15.0
+     ]
+    },
+    "fixed": false,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   },
+   {
+    "id": "148407b0-c476-50d8-a336-6caa3d4b8216",
+    "name": "Offset bolt",
+    "part_path": "sw-bolt-m8.cadpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      -24.0,
+      -28.0,
+      27.0
+     ]
+    },
+    "fixed": false,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   },
+   {
+    "id": "9ccec5c3-06c3-5690-b481-93bda950b6a7",
+    "name": "bolt 4",
+    "part_path": "sw-bolt-m8.cadpart",
+    "transform": {
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "translation": [
+      28.0,
+      -28.0,
+      15.0
+     ]
+    },
+    "fixed": false,
+    "custom_properties": {},
+    "visible": true,
+    "suppressed": false,
+    "transparent": false,
+    "flexible": false,
+    "flexible_poses": {}
+   }
+  ],
+  "mates": [],
+  "exploded_view": {
+   "steps": [],
+   "exploded": false
+  },
+  "patterns": [],
+  "named_views": {},
+  "display_states": {},
+  "active_display_state": null,
+  "configurations": {},
+  "active_configuration": null
+ }
+}

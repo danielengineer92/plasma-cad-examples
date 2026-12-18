@@ -1,0 +1,232 @@
+{
+  "format_version": 13,
+  "document": {
+    "force_study": {
+      "fixed_face": {
+        "owning_feature": "6e77faee-1af1-5362-a4cb-dc83c5549e5b",
+        "kind": "Face",
+        "hint": {
+          "point": [
+            4.0,
+            -15.0,
+            80.0
+          ],
+          "direction": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "measure": 240.0,
+          "index_at_creation": 1
+        }
+      },
+      "load_face": {
+        "owning_feature": "6e77faee-1af1-5362-a4cb-dc83c5549e5b",
+        "kind": "Face",
+        "hint": {
+          "point": [
+            54.0,
+            -15.0,
+            8.0
+          ],
+          "direction": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "measure": 2760.0,
+          "index_at_creation": 5
+        }
+      },
+      "force_n": [
+        0.0,
+        0.0,
+        -1000.0
+      ],
+      "young_mpa": 210000.0,
+      "poisson": 0.3,
+      "mesh_mm": 1.49
+    },
+    "meta": {
+      "name": "Steel L bracket",
+      "description": "Original linear-static demonstration bracket"
+    },
+    "units": "Millimeters",
+    "custom_properties": {},
+    "revision_table": [],
+    "material": "Steel",
+    "custom_materials": [],
+    "assigned_custom_material": null,
+    "parameters": {},
+    "sketches": {
+      "2cb3eab5-214d-54a9-873a-43657307f3cd": {
+        "name": "L section",
+        "sketch": {
+          "entities": {
+            "92f33b85-bb1a-5854-b2b2-31193f9d08bc": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    8.0,
+                    8.0
+                  ],
+                  "end": [
+                    8.0,
+                    80.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "95e983be-c2cf-5eff-a2c9-12ac1491aa1b": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    100.0,
+                    8.0
+                  ],
+                  "end": [
+                    8.0,
+                    8.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "99e6ce7b-d1c0-5922-9c9a-183091174586": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    100.0,
+                    0.0
+                  ],
+                  "end": [
+                    100.0,
+                    8.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "9ed173e7-deab-5e6f-a1f3-8f26427cb557": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    80.0
+                  ],
+                  "end": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "9fc25c03-a846-5efc-aa12-1ff3416d56a2": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "e54639d7-a722-5dff-b115-b89fb28bd4e7": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    0.0,
+                    0.0
+                  ],
+                  "end": [
+                    100.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "ea50c8e3-b6d5-58be-99dc-29435e9cf462": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    8.0,
+                    80.0
+                  ],
+                  "end": [
+                    0.0,
+                    80.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "9fc25c03-a846-5efc-aa12-1ff3416d56a2",
+          "revolve_axis": null,
+          "driven": []
+        },
+        "plane": {
+          "Reference": "XZ"
+        },
+        "visible": false
+      }
+    },
+    "sketches_3d": {},
+    "reference_meshes": {},
+    "features": [
+      {
+        "id": "6e77faee-1af1-5362-a4cb-dc83c5549e5b",
+        "name": "Bracket width",
+        "def": {
+          "ExtrudeBoss": {
+            "sketch": "2cb3eab5-214d-54a9-873a-43657307f3cd",
+            "distance": 30.0,
+            "reverse": false,
+            "symmetric": false,
+            "selected_contours": null,
+            "merge_result": true,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind"
+          }
+        },
+        "suppressed": false
+      }
+    ],
+    "body_names": {},
+    "body_visibility": {},
+    "datum_visibility": {},
+    "body_appearances": {},
+    "body_materials": {},
+    "body_appearance_overrides": [],
+    "sheet_bodies": [],
+    "surface_bodies": [],
+    "curve_bodies": [],
+    "sheet_params": null,
+    "gauge_table": [],
+    "bend_allowance_table": [],
+    "bend_deduction_table": [],
+    "bends": [],
+    "configurations": {},
+    "active_config": null,
+    "rollback_index": null,
+    "named_views": {},
+    "globals": {},
+    "dimension_equations": {}
+  }
+}

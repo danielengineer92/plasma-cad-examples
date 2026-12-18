@@ -1,0 +1,1254 @@
+{
+ "format_version": 12,
+ "document": {
+  "meta": {
+   "name": "Vented enclosure",
+   "description": "Instrument cover, 120 x 80 x 25 mm"
+  },
+  "units": "Millimeters",
+  "custom_properties": {},
+  "revision_table": [],
+  "material": "Aluminum6061",
+  "custom_materials": [],
+  "assigned_custom_material": null,
+  "parameters": {},
+  "sketches": {
+   "1479ee8e-5209-5fbc-bf38-214e8e6e17e9": {
+    "name": "Blank",
+    "plane": {
+     "Reference": "XY"
+    },
+    "visible": false,
+    "sketch": {
+     "entities": {
+      "028bba86-f93a-527c-8042-1a8a9a5caec7": {
+       "geo": {
+        "Point": {
+         "pos": [
+          0.0,
+          0.0
+         ]
+        }
+       },
+       "construction": true,
+       "fixed": true
+      },
+      "839f989d-6fa5-5f62-821b-1e9a049b28d5": {
+       "geo": {
+        "Line": {
+         "start": [
+          0.0,
+          0.0
+         ],
+         "end": [
+          120.0,
+          0.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "6b4941b1-10d9-5fec-b7f6-f9daf1559e21": {
+       "geo": {
+        "Line": {
+         "start": [
+          120.0,
+          0.0
+         ],
+         "end": [
+          120.0,
+          80.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "3eac6387-d708-56dd-bb73-da8724bb665f": {
+       "geo": {
+        "Line": {
+         "start": [
+          120.0,
+          80.0
+         ],
+         "end": [
+          0.0,
+          80.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "fd326548-8554-571d-bd96-278c56247285": {
+       "geo": {
+        "Line": {
+         "start": [
+          0.0,
+          80.0
+         ],
+         "end": [
+          0.0,
+          0.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      }
+     },
+     "constraints": {},
+     "dimension_drivers": {},
+     "origin": "028bba86-f93a-527c-8042-1a8a9a5caec7",
+     "revolve_axis": null,
+     "driven": []
+    }
+   },
+   "0fd71d91-6845-5dee-9711-75023ebfafff": {
+    "name": "Vents and mounting holes",
+    "plane": {
+     "Offset": {
+      "base": {
+       "Reference": "XY"
+      },
+      "distance": 1.0
+     }
+    },
+    "visible": false,
+    "sketch": {
+     "entities": {
+      "1e156d50-66d0-50f1-b381-99b588240aa1": {
+       "geo": {
+        "Point": {
+         "pos": [
+          0.0,
+          0.0
+         ]
+        }
+       },
+       "construction": true,
+       "fixed": true
+      },
+      "e0abf295-952c-5499-9a15-5a4b1b235b27": {
+       "geo": {
+        "Circle": {
+         "center": [
+          9.5,
+          9.5
+         ],
+         "radius": 2.4
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ce7383d5-669d-5603-93cc-4808abf18d42": {
+       "geo": {
+        "Circle": {
+         "center": [
+          9.5,
+          70.5
+         ],
+         "radius": 2.4
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "148911cf-4378-510d-8d6a-b72dbcd36580": {
+       "geo": {
+        "Circle": {
+         "center": [
+          110.5,
+          9.5
+         ],
+         "radius": 2.4
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "6844d6a0-31bd-5a81-b79d-585826f87641": {
+       "geo": {
+        "Circle": {
+         "center": [
+          110.5,
+          70.5
+         ],
+         "radius": 2.4
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "02a6bb52-084a-57d9-a13f-6688c9ba1137": {
+       "geo": {
+        "Line": {
+         "start": [
+          25.5,
+          21.0
+         ],
+         "end": [
+          25.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ca2dd9f6-071c-5271-89a7-d8a9fa2a18d9": {
+       "geo": {
+        "Arc": {
+         "center": [
+          24.0,
+          59.0
+         ],
+         "start": [
+          25.5,
+          59.0
+         ],
+         "end": [
+          22.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "cb7e46fd-b7a9-5e79-9dcd-ec6d7f8dbc6b": {
+       "geo": {
+        "Line": {
+         "start": [
+          22.5,
+          59.0
+         ],
+         "end": [
+          22.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "cfe63145-232e-5673-823d-1fca045321eb": {
+       "geo": {
+        "Arc": {
+         "center": [
+          24.0,
+          21.0
+         ],
+         "start": [
+          22.5,
+          21.0
+         ],
+         "end": [
+          25.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "0ebe0b5f-5376-50d7-b1c8-95d41cf68255": {
+       "geo": {
+        "Line": {
+         "start": [
+          31.5,
+          21.0
+         ],
+         "end": [
+          31.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "477029d4-7f75-54c8-a24a-caf316c63805": {
+       "geo": {
+        "Arc": {
+         "center": [
+          30.0,
+          59.0
+         ],
+         "start": [
+          31.5,
+          59.0
+         ],
+         "end": [
+          28.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "9c4f5e65-87b3-59c9-b27e-84d5dc920f7b": {
+       "geo": {
+        "Line": {
+         "start": [
+          28.5,
+          59.0
+         ],
+         "end": [
+          28.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "7cf69810-ef71-5d88-b03f-e4a561ecc7c9": {
+       "geo": {
+        "Arc": {
+         "center": [
+          30.0,
+          21.0
+         ],
+         "start": [
+          28.5,
+          21.0
+         ],
+         "end": [
+          31.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "20b7c810-9ad8-5cbd-a8a2-76d5a42a72de": {
+       "geo": {
+        "Line": {
+         "start": [
+          37.5,
+          21.0
+         ],
+         "end": [
+          37.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "0e47a5bf-0fc0-5a28-8c48-01e9dbcb6a62": {
+       "geo": {
+        "Arc": {
+         "center": [
+          36.0,
+          59.0
+         ],
+         "start": [
+          37.5,
+          59.0
+         ],
+         "end": [
+          34.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "1b1330fc-f4bc-5a83-974f-8d575350c7f6": {
+       "geo": {
+        "Line": {
+         "start": [
+          34.5,
+          59.0
+         ],
+         "end": [
+          34.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "0cbd9c39-2210-541f-af14-efb665a4c2dc": {
+       "geo": {
+        "Arc": {
+         "center": [
+          36.0,
+          21.0
+         ],
+         "start": [
+          34.5,
+          21.0
+         ],
+         "end": [
+          37.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "cad91c57-e70d-5be2-ad95-4ec0a4e6ea05": {
+       "geo": {
+        "Line": {
+         "start": [
+          43.5,
+          21.0
+         ],
+         "end": [
+          43.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "9ddb50bf-416f-5b4a-be53-bbc89efe82b3": {
+       "geo": {
+        "Arc": {
+         "center": [
+          42.0,
+          59.0
+         ],
+         "start": [
+          43.5,
+          59.0
+         ],
+         "end": [
+          40.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ba7b75df-5393-559a-bbbd-9c4ea51dc28f": {
+       "geo": {
+        "Line": {
+         "start": [
+          40.5,
+          59.0
+         ],
+         "end": [
+          40.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "3a55e6f8-3833-5bbd-b6c5-039925f25fbc": {
+       "geo": {
+        "Arc": {
+         "center": [
+          42.0,
+          21.0
+         ],
+         "start": [
+          40.5,
+          21.0
+         ],
+         "end": [
+          43.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "00dbe47e-6f58-5b3f-9f50-d7356e4a1736": {
+       "geo": {
+        "Line": {
+         "start": [
+          49.5,
+          21.0
+         ],
+         "end": [
+          49.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "f83aa66d-9586-5a66-96e4-95eb2b255af7": {
+       "geo": {
+        "Arc": {
+         "center": [
+          48.0,
+          59.0
+         ],
+         "start": [
+          49.5,
+          59.0
+         ],
+         "end": [
+          46.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "e7c128cc-f30d-56c3-bc7f-8b051eee9044": {
+       "geo": {
+        "Line": {
+         "start": [
+          46.5,
+          59.0
+         ],
+         "end": [
+          46.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "946b3f9d-ed45-546e-bad9-c4e93cb18cdb": {
+       "geo": {
+        "Arc": {
+         "center": [
+          48.0,
+          21.0
+         ],
+         "start": [
+          46.5,
+          21.0
+         ],
+         "end": [
+          49.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ec182e1d-ff85-5df8-a84e-2cfadb7f9fc1": {
+       "geo": {
+        "Line": {
+         "start": [
+          55.5,
+          21.0
+         ],
+         "end": [
+          55.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "1a6b0281-778b-52df-9fc3-19477ce1098d": {
+       "geo": {
+        "Arc": {
+         "center": [
+          54.0,
+          59.0
+         ],
+         "start": [
+          55.5,
+          59.0
+         ],
+         "end": [
+          52.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "3bcde050-ff43-5e9f-8a73-eb1af1869eb8": {
+       "geo": {
+        "Line": {
+         "start": [
+          52.5,
+          59.0
+         ],
+         "end": [
+          52.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "aa185c2d-ab40-5b29-8d57-c454442110a7": {
+       "geo": {
+        "Arc": {
+         "center": [
+          54.0,
+          21.0
+         ],
+         "start": [
+          52.5,
+          21.0
+         ],
+         "end": [
+          55.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "a5a7921e-f5e4-5b23-8186-391fbbbc6ab4": {
+       "geo": {
+        "Line": {
+         "start": [
+          61.5,
+          21.0
+         ],
+         "end": [
+          61.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "1ab0d894-bffd-5f5e-8aa9-6e4da8507500": {
+       "geo": {
+        "Arc": {
+         "center": [
+          60.0,
+          59.0
+         ],
+         "start": [
+          61.5,
+          59.0
+         ],
+         "end": [
+          58.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "c7c59ea3-b6aa-5822-af46-076819218460": {
+       "geo": {
+        "Line": {
+         "start": [
+          58.5,
+          59.0
+         ],
+         "end": [
+          58.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "6fd1095e-acd0-5569-9309-cd0e3bfcdd47": {
+       "geo": {
+        "Arc": {
+         "center": [
+          60.0,
+          21.0
+         ],
+         "start": [
+          58.5,
+          21.0
+         ],
+         "end": [
+          61.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "fbba8181-827f-5581-9e50-d094847f1ffb": {
+       "geo": {
+        "Line": {
+         "start": [
+          67.5,
+          21.0
+         ],
+         "end": [
+          67.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "374edcdc-bf2e-5bbc-bae8-b4d05c51d1a4": {
+       "geo": {
+        "Arc": {
+         "center": [
+          66.0,
+          59.0
+         ],
+         "start": [
+          67.5,
+          59.0
+         ],
+         "end": [
+          64.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "47260a68-8864-586f-8c55-bf88f4bb0bf5": {
+       "geo": {
+        "Line": {
+         "start": [
+          64.5,
+          59.0
+         ],
+         "end": [
+          64.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "07579c9c-5e6d-5ba3-bf5b-59ff0063f277": {
+       "geo": {
+        "Arc": {
+         "center": [
+          66.0,
+          21.0
+         ],
+         "start": [
+          64.5,
+          21.0
+         ],
+         "end": [
+          67.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "120effdf-e324-5e72-890f-f81ee1bf9bb8": {
+       "geo": {
+        "Line": {
+         "start": [
+          73.5,
+          21.0
+         ],
+         "end": [
+          73.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "c6f020f4-e22f-53ee-abac-4730d9a7d80a": {
+       "geo": {
+        "Arc": {
+         "center": [
+          72.0,
+          59.0
+         ],
+         "start": [
+          73.5,
+          59.0
+         ],
+         "end": [
+          70.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "47d8fcf1-3488-5903-8cec-3f54015c3b24": {
+       "geo": {
+        "Line": {
+         "start": [
+          70.5,
+          59.0
+         ],
+         "end": [
+          70.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "7ef9aa44-ade9-5842-a6ae-8df0b57d43ba": {
+       "geo": {
+        "Arc": {
+         "center": [
+          72.0,
+          21.0
+         ],
+         "start": [
+          70.5,
+          21.0
+         ],
+         "end": [
+          73.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "37ae08dd-433b-5e28-9cf5-5565271b3694": {
+       "geo": {
+        "Line": {
+         "start": [
+          79.5,
+          21.0
+         ],
+         "end": [
+          79.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "30cec18a-f754-5b5e-a67a-02524b3e4c5e": {
+       "geo": {
+        "Arc": {
+         "center": [
+          78.0,
+          59.0
+         ],
+         "start": [
+          79.5,
+          59.0
+         ],
+         "end": [
+          76.5,
+          59.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "1f212f6e-10a7-59e1-b39b-0b7003d385d8": {
+       "geo": {
+        "Line": {
+         "start": [
+          76.5,
+          59.0
+         ],
+         "end": [
+          76.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "410320b2-33fc-5567-a05f-43ae7a00a0ff": {
+       "geo": {
+        "Arc": {
+         "center": [
+          78.0,
+          21.0
+         ],
+         "start": [
+          76.5,
+          21.0
+         ],
+         "end": [
+          79.5,
+          21.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "515c83e7-63a4-549c-8675-ec8ceb303756": {
+       "geo": {
+        "Circle": {
+         "center": [
+          96.0,
+          25.0
+         ],
+         "radius": 9.0
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "6bd7bab4-cea0-5a46-bd7f-7f956dd64682": {
+       "geo": {
+        "Line": {
+         "start": [
+          89.5,
+          46.0
+         ],
+         "end": [
+          102.5,
+          46.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ef9ab3f7-1a56-5a94-8ec0-b4964b33e7c2": {
+       "geo": {
+        "Arc": {
+         "center": [
+          102.5,
+          48.0
+         ],
+         "start": [
+          102.5,
+          46.0
+         ],
+         "end": [
+          104.5,
+          48.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "c7a00fb4-88e5-5036-b519-14c47e00f3a3": {
+       "geo": {
+        "Line": {
+         "start": [
+          104.5,
+          48.0
+         ],
+         "end": [
+          104.5,
+          60.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "fc259d63-0cd2-553c-86b4-a7105d8fa98c": {
+       "geo": {
+        "Arc": {
+         "center": [
+          102.5,
+          60.0
+         ],
+         "start": [
+          104.5,
+          60.0
+         ],
+         "end": [
+          102.5,
+          62.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "8508db14-353e-5ad8-ab2a-9932e6b09dba": {
+       "geo": {
+        "Line": {
+         "start": [
+          102.5,
+          62.0
+         ],
+         "end": [
+          89.5,
+          62.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "ab936eba-9f28-538a-a0a6-8c8e14027958": {
+       "geo": {
+        "Arc": {
+         "center": [
+          89.5,
+          60.0
+         ],
+         "start": [
+          89.5,
+          62.0
+         ],
+         "end": [
+          87.5,
+          60.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "d27816c6-015b-5d0e-9915-3d4a5c1920b7": {
+       "geo": {
+        "Line": {
+         "start": [
+          87.5,
+          60.0
+         ],
+         "end": [
+          87.5,
+          48.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      },
+      "c3754dfd-2754-50ee-8dcd-8f9bd6725838": {
+       "geo": {
+        "Arc": {
+         "center": [
+          89.5,
+          48.0
+         ],
+         "start": [
+          87.5,
+          48.0
+         ],
+         "end": [
+          89.5,
+          46.0
+         ]
+        }
+       },
+       "construction": false,
+       "fixed": false
+      }
+     },
+     "constraints": {},
+     "dimension_drivers": {},
+     "origin": "1e156d50-66d0-50f1-b381-99b588240aa1",
+     "revolve_axis": null,
+     "driven": []
+    }
+   }
+  },
+  "sketches_3d": {},
+  "reference_meshes": {},
+  "features": [
+   {
+    "id": "56e8c0a5-f8ed-5e03-9a69-0aad48735773",
+    "name": "Base-Flange",
+    "def": {
+     "BaseFlange": {
+      "sketch": "1479ee8e-5209-5fbc-bf38-214e8e6e17e9",
+      "direction": "Up"
+     }
+    },
+    "suppressed": false
+   },
+   {
+    "id": "88ce2f85-323c-5ecc-ad04-9a58ee23146c",
+    "name": "Wall-Front",
+    "def": {
+     "EdgeFlange": {
+      "edge": {
+       "owning_feature": "56e8c0a5-f8ed-5e03-9a69-0aad48735773",
+       "kind": "Edge",
+       "hint": {
+        "point": [
+         60.0,
+         0.0,
+         1.0
+        ],
+        "direction": null,
+        "measure": 120.0,
+        "index_at_creation": 0
+       }
+      },
+      "angle_deg": 90.0,
+      "length_mm": 25.0,
+      "position": "MaterialInside",
+      "relief": "FromSheet",
+      "length_reference": "OuterVirtualSharp"
+     }
+    },
+    "suppressed": false
+   },
+   {
+    "id": "2a1b4a5a-e020-5e8c-b0ae-b49788ec0fde",
+    "name": "Wall-Right",
+    "def": {
+     "EdgeFlange": {
+      "edge": {
+       "owning_feature": "56e8c0a5-f8ed-5e03-9a69-0aad48735773",
+       "kind": "Edge",
+       "hint": {
+        "point": [
+         120.0,
+         40.0,
+         1.0
+        ],
+        "direction": null,
+        "measure": 80.0,
+        "index_at_creation": 0
+       }
+      },
+      "angle_deg": 90.0,
+      "length_mm": 25.0,
+      "position": "MaterialInside",
+      "relief": "FromSheet",
+      "length_reference": "OuterVirtualSharp"
+     }
+    },
+    "suppressed": false
+   },
+   {
+    "id": "cf6eb25b-079c-5c19-a17d-7e2ae4186a67",
+    "name": "Wall-Back",
+    "def": {
+     "EdgeFlange": {
+      "edge": {
+       "owning_feature": "56e8c0a5-f8ed-5e03-9a69-0aad48735773",
+       "kind": "Edge",
+       "hint": {
+        "point": [
+         60.0,
+         80.0,
+         1.0
+        ],
+        "direction": null,
+        "measure": 120.0,
+        "index_at_creation": 0
+       }
+      },
+      "angle_deg": 90.0,
+      "length_mm": 25.0,
+      "position": "MaterialInside",
+      "relief": "FromSheet",
+      "length_reference": "OuterVirtualSharp"
+     }
+    },
+    "suppressed": false
+   },
+   {
+    "id": "a8483c9e-0950-5491-9fd7-b612b99c2686",
+    "name": "Wall-Left",
+    "def": {
+     "EdgeFlange": {
+      "edge": {
+       "owning_feature": "56e8c0a5-f8ed-5e03-9a69-0aad48735773",
+       "kind": "Edge",
+       "hint": {
+        "point": [
+         0.0,
+         40.0,
+         1.0
+        ],
+        "direction": null,
+        "measure": 80.0,
+        "index_at_creation": 0
+       }
+      },
+      "angle_deg": 90.0,
+      "length_mm": 25.0,
+      "position": "MaterialInside",
+      "relief": "FromSheet",
+      "length_reference": "OuterVirtualSharp"
+     }
+    },
+    "suppressed": false
+   },
+   {
+    "id": "5162111b-0343-58c0-9d93-0499e6155810",
+    "name": "Vents and panel cutouts",
+    "def": {
+     "ExtrudeCut": {
+      "sketch": "0fd71d91-6845-5dee-9711-75023ebfafff",
+      "distance": 1.0,
+      "reverse": true,
+      "selected_contours": null,
+      "start": "SketchPlane",
+      "end": "Blind",
+      "direction_2": false,
+      "distance_2": 10.0,
+      "end_2": "Blind",
+      "through_all": true
+     }
+    },
+    "suppressed": false
+   }
+  ],
+  "body_names": {},
+  "body_visibility": {},
+  "datum_visibility": {},
+  "body_appearances": {
+   "56e8c0a5-f8ed-5e03-9a69-0aad48735773": {
+    "color": [
+     0.065,
+     0.38,
+     0.69
+    ],
+    "roughness": 0.33
+   }
+  },
+  "body_materials": {},
+  "body_appearance_overrides": [],
+  "sheet_bodies": [],
+  "surface_bodies": [],
+  "curve_bodies": [],
+  "sheet_params": {
+   "thickness_mm": 1.0,
+   "bend_radius_mm": 1.0,
+   "k_factor": 0.44,
+   "relief": "Rect",
+   "relief_width_mm": 1.0,
+   "relief_depth_mm": 1.0
+  },
+  "gauge_table": [],
+  "bend_allowance_table": [],
+  "bend_deduction_table": [],
+  "bends": [],
+  "configurations": {},
+  "active_config": null,
+  "rollback_index": null,
+  "named_views": {},
+  "globals": {},
+  "dimension_equations": {}
+ }
+}

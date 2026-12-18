@@ -1,0 +1,84 @@
+{
+  "version": "0.2.10",
+  "report_sha256": "106aaf1327a88c3150cf725eed2fdc1a28c02fe6f59d44404ff13674288b1418",
+  "analysis": "Linear static solid",
+  "study": {
+    "fixed_face": {
+      "hint": {
+        "direction": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "index_at_creation": 1,
+        "measure": 240.0,
+        "point": [
+          4.0,
+          -15.0,
+          80.0
+        ]
+      },
+      "kind": "Face",
+      "owning_feature": "6e77faee-1af1-5362-a4cb-dc83c5549e5b"
+    },
+    "force_n": [
+      0.0,
+      0.0,
+      -1000.0
+    ],
+    "load_face": {
+      "hint": {
+        "direction": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "index_at_creation": 5,
+        "measure": 2760.0,
+        "point": [
+          54.0,
+          -15.0,
+          8.0
+        ]
+      },
+      "kind": "Face",
+      "owning_feature": "6e77faee-1af1-5362-a4cb-dc83c5549e5b"
+    },
+    "mesh_mm": 1.49,
+    "poisson": 0.3,
+    "young_mpa": 210000.0
+  },
+  "units": {
+    "force": "N",
+    "length": "mm",
+    "stress": "MPa"
+  },
+  "result": {
+    "mesh_origin_world_mm": [
+      50.0,
+      -15.0,
+      40.0
+    ],
+    "max_displacement_mm": 1.8188622279890718,
+    "max_von_mises_mpa": 318.7597865140043,
+    "reaction_n": [
+      -5.418509929810966e-05,
+      1.635600003124793e-05,
+      999.999994139999
+    ],
+    "reaction_moment_nmm": [
+      -0.0010766482415363043,
+      -4000.002627384654,
+      -0.0008945956041372938
+    ],
+    "force_balance_error": 5.690240183694468e-08,
+    "moment_balance_error": 2.2633831661688667e-08,
+    "strain_energy_nmm": 424.91661260288026,
+    "node_count": 98247,
+    "element_count": 62719,
+    "support_nodes": 663,
+    "loaded_area_mm2": 2759.999999999993,
+    "mesh_volume_mm3": 41280.00000000031
+  },
+  "display_deformation_scale": 0
+}

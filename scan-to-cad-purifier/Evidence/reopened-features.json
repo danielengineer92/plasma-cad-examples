@@ -1,0 +1,56 @@
+[
+  {
+    "error": null,
+    "kind": "Extrude",
+    "name": "Housing",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Fillet",
+    "name": "Shoulder",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Cut",
+    "name": "Outlet",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Cut",
+    "name": "Intake band",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Fillet",
+    "name": "Foot radius",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Cut",
+    "name": "Swirl grille",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Extrude",
+    "name": "Control cap",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Cut",
+    "name": "Indicators",
+    "state": "ok"
+  },
+  {
+    "error": null,
+    "kind": "Cut",
+    "name": "Intake slots",
+    "state": "ok"
+  }
+]

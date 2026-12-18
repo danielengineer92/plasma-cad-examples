@@ -1,0 +1,728 @@
+{
+  "format_version": 12,
+  "document": {
+    "meta": {
+      "name": "Motor plate",
+      "description": "NEMA 17 motor mount plate"
+    },
+    "units": "Millimeters",
+    "custom_properties": {},
+    "revision_table": [],
+    "material": "Aluminum6061",
+    "custom_materials": [],
+    "assigned_custom_material": null,
+    "parameters": {},
+    "sketches": {
+      "3e662506-a513-5771-9c4f-398dbde23b8a": {
+        "name": "Plate",
+        "plane": {
+          "Reference": "XY"
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "2e0ea061-f23d-5016-a882-59641fcb5991": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "721b2228-5d7b-56ad-83c7-f92bda3d593c": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -27.0,
+                    -35.0
+                  ],
+                  "end": [
+                    27.0,
+                    -35.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "17d6c318-5a42-5017-820b-1caf1bed99af": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    -27.0
+                  ],
+                  "start": [
+                    27.0,
+                    -35.0
+                  ],
+                  "end": [
+                    35.0,
+                    -27.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "a5aca076-71b0-54c6-8d67-080abfc758de": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    35.0,
+                    -27.0
+                  ],
+                  "end": [
+                    35.0,
+                    27.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "095ca186-f5fb-538f-a4e4-64246463f247": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    27.0
+                  ],
+                  "start": [
+                    35.0,
+                    27.0
+                  ],
+                  "end": [
+                    27.0,
+                    35.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "ff006f7e-99a4-50ae-a4bd-b26e242e4ee8": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    27.0,
+                    35.0
+                  ],
+                  "end": [
+                    -27.0,
+                    35.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "570b5b12-385a-56bb-b95a-f702790437bc": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    27.0
+                  ],
+                  "start": [
+                    -27.0,
+                    35.0
+                  ],
+                  "end": [
+                    -35.0,
+                    27.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "f44e510d-949d-5214-ac92-d5b145947b11": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -35.0,
+                    27.0
+                  ],
+                  "end": [
+                    -35.0,
+                    -27.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "f908cce3-6f55-5dbd-a8ce-137cf01b1f24": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    -27.0
+                  ],
+                  "start": [
+                    -35.0,
+                    -27.0
+                  ],
+                  "end": [
+                    -27.0,
+                    -35.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "2e0ea061-f23d-5016-a882-59641fcb5991",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "7fee6020-8982-5e1e-9561-56552ef8995e": {
+        "name": "Motor holes",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": 6.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "25e27049-6667-5a02-a2ed-9df95307e06a": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "f69e9478-129e-59b7-972f-a3c2c03d959b": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    0.0,
+                    0.0
+                  ],
+                  "radius": 11.25
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "337dd172-f0bd-51b8-97d0-9e17dc581a86": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    -15.5,
+                    -15.5
+                  ],
+                  "radius": 1.7
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "57375d2e-88a8-5274-a834-e3e42159ffd2": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    -15.5,
+                    15.5
+                  ],
+                  "radius": 1.7
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "160f4192-21c4-5cce-9299-22e8c77d2dff": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    15.5,
+                    -15.5
+                  ],
+                  "radius": 1.7
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "84774c1f-aa8e-5a70-8b79-4f0158ef2ccc": {
+              "geo": {
+                "Circle": {
+                  "center": [
+                    15.5,
+                    15.5
+                  ],
+                  "radius": 1.7
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "25e27049-6667-5a02-a2ed-9df95307e06a",
+          "revolve_axis": null,
+          "driven": []
+        }
+      },
+      "d56e2962-d033-5540-a15d-cdd428700a8f": {
+        "name": "Tension slots",
+        "plane": {
+          "Offset": {
+            "base": {
+              "Reference": "XY"
+            },
+            "distance": 6.0
+          }
+        },
+        "visible": false,
+        "sketch": {
+          "entities": {
+            "6a167ddb-57dd-5487-8536-9b1b1edc43d7": {
+              "geo": {
+                "Point": {
+                  "pos": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "construction": true,
+              "fixed": true
+            },
+            "cd81131d-b198-51f5-a3d7-129204069c1d": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -24.25,
+                    -19.0
+                  ],
+                  "end": [
+                    -24.25,
+                    -9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "1a8017df-cea9-5a72-81d4-64ed9bdf4c41": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    -9.0
+                  ],
+                  "start": [
+                    -24.25,
+                    -9.0
+                  ],
+                  "end": [
+                    -29.75,
+                    -9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "47a3a91c-ea99-5047-a408-1caafc2c66e9": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -29.75,
+                    -9.0
+                  ],
+                  "end": [
+                    -29.75,
+                    -19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "8a98aca4-ad75-5020-8ec1-01fa22e7ab6f": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    -19.0
+                  ],
+                  "start": [
+                    -29.75,
+                    -19.0
+                  ],
+                  "end": [
+                    -24.25,
+                    -19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "693e9475-5e06-50f6-a73f-406297e7e5c9": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -24.25,
+                    9.0
+                  ],
+                  "end": [
+                    -24.25,
+                    19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "191b3f2c-050e-5f8b-a697-896eb80e9acd": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    19.0
+                  ],
+                  "start": [
+                    -24.25,
+                    19.0
+                  ],
+                  "end": [
+                    -29.75,
+                    19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "ed8132e9-d087-5283-b5a1-c32c620644c9": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    -29.75,
+                    19.0
+                  ],
+                  "end": [
+                    -29.75,
+                    9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "1567bc12-9188-503d-83d5-5bdda72dba31": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    -27.0,
+                    9.0
+                  ],
+                  "start": [
+                    -29.75,
+                    9.0
+                  ],
+                  "end": [
+                    -24.25,
+                    9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "23f873bc-acf7-58a8-817c-2b276ac338b0": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    29.75,
+                    -19.0
+                  ],
+                  "end": [
+                    29.75,
+                    -9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "938f801e-a5c7-545a-af89-2a7e0a494c2a": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    -9.0
+                  ],
+                  "start": [
+                    29.75,
+                    -9.0
+                  ],
+                  "end": [
+                    24.25,
+                    -9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "5e4beb3e-8cff-5c09-879f-034559a577bd": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    24.25,
+                    -9.0
+                  ],
+                  "end": [
+                    24.25,
+                    -19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "f5bb7048-33d1-5d77-bc86-1d91d8fa4742": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    -19.0
+                  ],
+                  "start": [
+                    24.25,
+                    -19.0
+                  ],
+                  "end": [
+                    29.75,
+                    -19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "67d305d8-1bf7-5310-99c5-d24c5bb8fb37": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    29.75,
+                    9.0
+                  ],
+                  "end": [
+                    29.75,
+                    19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "e59f045a-e6df-55bc-9c64-789f1d3bbd08": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    19.0
+                  ],
+                  "start": [
+                    29.75,
+                    19.0
+                  ],
+                  "end": [
+                    24.25,
+                    19.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "e1899486-aa68-57b5-8221-daab6ba50489": {
+              "geo": {
+                "Line": {
+                  "start": [
+                    24.25,
+                    19.0
+                  ],
+                  "end": [
+                    24.25,
+                    9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            },
+            "d720b69e-6968-5d7d-a525-89f1c072ddc4": {
+              "geo": {
+                "Arc": {
+                  "center": [
+                    27.0,
+                    9.0
+                  ],
+                  "start": [
+                    24.25,
+                    9.0
+                  ],
+                  "end": [
+                    29.75,
+                    9.0
+                  ]
+                }
+              },
+              "construction": false,
+              "fixed": false
+            }
+          },
+          "constraints": {},
+          "dimension_drivers": {},
+          "origin": "6a167ddb-57dd-5487-8536-9b1b1edc43d7",
+          "revolve_axis": null,
+          "driven": []
+        }
+      }
+    },
+    "sketches_3d": {},
+    "reference_meshes": {},
+    "features": [
+      {
+        "id": "12d166d6-0991-5ec1-b4b3-54129f798640",
+        "name": "Plate",
+        "def": {
+          "ExtrudeBoss": {
+            "sketch": "3e662506-a513-5771-9c4f-398dbde23b8a",
+            "distance": 6.0,
+            "reverse": false,
+            "selected_contours": null,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind",
+            "symmetric": false,
+            "merge_result": true
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "61cd241f-60b7-5880-a7d3-43d92a68dbf2",
+        "name": "Edge fillet",
+        "def": {
+          "Fillet": {
+            "edges": [
+              {
+                "owning_feature": "12d166d6-0991-5ec1-b4b3-54129f798640",
+                "kind": "Edge",
+                "hint": {
+                  "point": [
+                    0.0,
+                    35.0,
+                    6.0
+                  ],
+                  "direction": null,
+                  "measure": 266.2654824574367,
+                  "index_at_creation": 0
+                }
+              }
+            ],
+            "radius": 1.5,
+            "per_edge_radii": null,
+            "end_radius": null
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "5bf26437-11f4-50c2-941d-fcf6a699d86d",
+        "name": "Motor holes",
+        "def": {
+          "ExtrudeCut": {
+            "sketch": "7fee6020-8982-5e1e-9561-56552ef8995e",
+            "distance": 6.0,
+            "reverse": true,
+            "selected_contours": null,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind",
+            "through_all": true
+          }
+        },
+        "suppressed": false
+      },
+      {
+        "id": "16cba625-21f5-5304-a7d9-c8cc70e27362",
+        "name": "Tension slots",
+        "def": {
+          "ExtrudeCut": {
+            "sketch": "d56e2962-d033-5540-a15d-cdd428700a8f",
+            "distance": 6.0,
+            "reverse": true,
+            "selected_contours": null,
+            "start": "SketchPlane",
+            "end": "Blind",
+            "direction_2": false,
+            "distance_2": 10.0,
+            "end_2": "Blind",
+            "through_all": true
+          }
+        },
+        "suppressed": false
+      }
+    ],
+    "body_names": {},
+    "body_visibility": {},
+    "datum_visibility": {},
+    "body_appearances": {
+      "12d166d6-0991-5ec1-b4b3-54129f798640": {
+        "color": [
+          0.13,
+          0.36,
+          0.78
+        ],
+        "roughness": 0.45
+      }
+    },
+    "body_materials": {},
+    "body_appearance_overrides": [],
+    "sheet_bodies": [],
+    "surface_bodies": [],
+    "curve_bodies": [],
+    "sheet_params": null,
+    "gauge_table": [],
+    "bend_allowance_table": [],
+    "bend_deduction_table": [],
+    "bends": [],
+    "configurations": {},
+    "active_config": null,
+    "rollback_index": null,
+    "named_views": {},
+    "globals": {},
+    "dimension_equations": {}
+  }
+}

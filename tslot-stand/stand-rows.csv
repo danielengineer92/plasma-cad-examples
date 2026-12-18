@@ -1,0 +1,13 @@
+﻿Member,Profile,Length (mm),Quantity,Start angle (deg),End angle (deg),Cut,Material
+Front rail,Generic T-slot 40x40 mm V1,1200.0,1,0.0,0.0,Square,Aluminum 6061
+Rear rail,Generic T-slot 40x40 mm V1,1200.0,1,0.0,0.0,Square,Aluminum 6061
+Left cross,Generic T-slot 40x40 mm V1,640.0,1,0.0,0.0,Square,Aluminum 6061
+Left front leg,Generic T-slot 40x40 mm V1,760.0,1,0.0,0.0,Square,Aluminum 6061
+Left rear leg,Generic T-slot 40x40 mm V1,760.0,1,0.0,0.0,Square,Aluminum 6061
+Right cross,Generic T-slot 40x40 mm V1,640.0,1,0.0,0.0,Square,Aluminum 6061
+Right front leg,Generic T-slot 40x40 mm V1,760.0,1,0.0,0.0,Square,Aluminum 6061
+Right rear leg,Generic T-slot 40x40 mm V1,760.0,1,0.0,0.0,Square,Aluminum 6061
+Front tie,Generic T-slot 40x40 mm V1,1120.0,1,0.0,0.0,Square,Aluminum 6061
+Rear tie,Generic T-slot 40x40 mm V1,1120.0,1,0.0,0.0,Square,Aluminum 6061
+Left tie,Generic T-slot 40x40 mm V1,640.0,1,0.0,0.0,Square,Aluminum 6061
+Right tie,Generic T-slot 40x40 mm V1,640.0,1,0.0,0.0,Square,Aluminum 6061
