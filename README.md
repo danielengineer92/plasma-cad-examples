@@ -13,6 +13,8 @@ Each file here was built and checked in Plasma CAD 0.2.10. Open any of them, loo
 | [`force-analysis-bracket`](force-analysis-bracket) | A steel L-bracket and the summary of its linear static study: 1000 N, 62,719 elements, 1.82 mm deflection. |
 | [`interference-check`](interference-check) | A small assembly with a misplaced bolt. The interference check finds 341.875 mm³ of overlap. |
 
+**AI agents:** read [FOR-AI-AGENTS.md](FOR-AI-AGENTS.md) to write Plasma CAD part files from a script.
+
 ## Opening the files
 
 1. [Download Plasma CAD](https://plasma-cad.com) 0.2.10 or newer. Older versions cannot read these files.
